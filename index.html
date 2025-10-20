@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galaxy Courier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="gameWrap">
+    <h1>Galaxy Courier</h1>
+
+    <div class="hud">
+      <div class="info">Ұпай: <strong id="score">0</strong></div>
+      <div class="info">Жүрек: <strong id="lives">3</strong></div>
+      <div class="info">Деңгей: <strong id="level">1</strong></div>
+      <div id="controls">
+        <button id="pauseBtn" class="btn">Тоқтау</button>
+        <button id="restartBtn" class="btn">Басынан бастау</button>
+      </div>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="760" height="480"></canvas>
+      <div id="overlay" class="overlay">
+        <h2>Galaxy Courier</h2>
+        <p class="small">
+          Сен — галактикалық пошта курьерісің.
+Пакеттерді жеткіз, метеорлар мен жау дрондарынан сақтан.<br>
+          Басқару: бағыттауыштар немесе A/D — қозғалу, бос орын (Space) — пакет лақтыру.
+        </p>
+        <button id="startBtn" class="btn">Ойынды бастау</button>
+      </div>
+    </div>
+
+    <div class="mobile-controls">
+      <button id="leftBtn" class="btn">◀</button>
+      <button id="dropBtn" class="btn">●</button>
+      <button id="rightBtn" class="btn">▶</button>
+    </div>
+
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
